@@ -1,6 +1,6 @@
 # Audio Data Processing Syllabus
 
-Below is the complete syllabus for your GitHub Wiki. Click any module to navigate to its dedicated page for in-depth discussion.
+Welcome to my **sound-processing-hub** Wiki. Here you’ll find a comprehensive, modular syllabus on audio data processing. Use the links below to jump to each module’s dedicated page for in-depth discussion:
 
 1. [Module 1: Fundamentals of Sound and Digital Audio](Module-1-Fundamentals-of-Sound-and-Digital-Audio)  
 2. [Module 1.5: System Analysis and the Laplace Transform](Module-1.5-System-Analysis-and-Laplace-Transform)  
@@ -15,4 +15,3 @@ Below is the complete syllabus for your GitHub Wiki. Click any module to navigat
 11. [Module 10: Learned Representations & Deep Features](Module-10-Learned-Representations-and-Deep-Features)  
 12. [Module 11: Advanced Modeling Strategies](Module-11-Advanced-Modeling-Strategies)  
 13. [Module 12: Evaluation, Deployment & Best Practices](Module-12-Evaluation-Deployment-and-Best-Practices)  
-
