@@ -1,7 +1,7 @@
 ![image](https://github.com/user-attachments/assets/c401809b-9722-4909-bcdc-7f39984c5618)
 ![image](https://github.com/user-attachments/assets/9cfc977f-da41-487b-954f-b090ac385c7c)
 # LTI Systems and Convolution
-![image](https://github.com/user-attachments/assets/6d8e7115-c832-499e-ad6d-f191ee023b52)
+![image](https://github.com/user-attachments/assets/31ff7167-e2af-4364-ad2f-4c62f5837a3a)
 ![image](https://github.com/user-attachments/assets/ae33f808-0811-4f3a-9d5a-f1f0c3444912)
 ![image](https://github.com/user-attachments/assets/8b5aa121-7344-4125-bb97-0568c00b127b)
 ![image](https://github.com/user-attachments/assets/57fd694c-d8d9-497a-8c82-3bbf955a24db)
