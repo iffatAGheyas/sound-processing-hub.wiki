@@ -12,5 +12,10 @@
 ![image](https://github.com/user-attachments/assets/61881473-1d63-4ff3-8fc0-f6f7059dda65)
 ![image](https://github.com/user-attachments/assets/3d76345b-049a-43fa-99ab-d1859d8e236c)
 # Definition of the Laplace Transform
-![image](https://github.com/user-attachments/assets/35760d18-48a9-44a6-a987-50671d2d547c)
-![image](https://github.com/user-attachments/assets/c73135fc-7dd3-4e64-9d5f-43ae078a5389)
+![image](https://github.com/user-attachments/assets/8990f9c2-ef17-4053-aacf-bfd6788d1e1e)
+![image](https://github.com/user-attachments/assets/3ace264e-7e93-4eb6-9a3a-112531ccf79c)
+![image](https://github.com/user-attachments/assets/64d5b6e0-7d30-4da8-9f40-e92bb877d741)
+![image](https://github.com/user-attachments/assets/bc76bc85-acb9-49c9-b827-a1564ad88b2d)
+![image](https://github.com/user-attachments/assets/381f6a2d-f1ac-4663-bf21-16e4f0918ca0)
+
+
