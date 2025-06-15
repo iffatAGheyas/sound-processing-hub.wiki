@@ -30,3 +30,11 @@ The Discrete Fourier Transform (DFT) converts a finite-length time-domain signal
 Formula:
 ![image](https://github.com/user-attachments/assets/df549bad-b844-4aae-a7a6-434e0d947ced)
 ![image](https://github.com/user-attachments/assets/e58c6c44-b2df-41e6-afc3-00170d84362e)
+![image](https://github.com/user-attachments/assets/05fcb4c4-361a-4e74-907b-5544ebf0bd61)
+![image](https://github.com/user-attachments/assets/216a14a0-28c0-4f97-b5c9-2fb4561e22db)
+![image](https://github.com/user-attachments/assets/424bd44b-8370-42b4-b630-4d3138bfad57)
+![image](https://github.com/user-attachments/assets/0d6af0b2-f893-4ac7-a567-862684c4e4c2)
+![image](https://github.com/user-attachments/assets/671804be-a1f5-44a3-afe1-833f108e0d3a)
+![image](https://github.com/user-attachments/assets/8837a1fd-7aa0-4188-9ca6-4bba8d17c6fe)
+### Summary
+![image](https://github.com/user-attachments/assets/33c9ed29-f016-4697-8529-904b5c4a01cb)
