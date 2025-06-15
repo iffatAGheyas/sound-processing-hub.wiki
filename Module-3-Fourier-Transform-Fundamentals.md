@@ -38,3 +38,4 @@ Formula:
 ![image](https://github.com/user-attachments/assets/8837a1fd-7aa0-4188-9ca6-4bba8d17c6fe)
 ### Summary
 ![image](https://github.com/user-attachments/assets/33c9ed29-f016-4697-8529-904b5c4a01cb)
+![image](https://github.com/user-attachments/assets/484d4aa2-630d-4d8c-ae07-cd65ed1d54fe)
