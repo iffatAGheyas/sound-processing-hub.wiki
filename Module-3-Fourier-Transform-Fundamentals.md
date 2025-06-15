@@ -18,3 +18,13 @@
 ![image](https://github.com/user-attachments/assets/1efd0a14-e957-4ec0-aaf9-3d5321cee025)
 ![image](https://github.com/user-attachments/assets/eabfa312-a88f-4c63-b8c4-e0b662ff5939)
 ![image](https://github.com/user-attachments/assets/7b5319a6-ab4c-461a-be12-8d96b3bb76a6)
+![image](https://github.com/user-attachments/assets/e60a46ba-003e-478d-9438-3cb081ea7566)
+![image](https://github.com/user-attachments/assets/60b676ab-d2af-47fb-a9c6-91f0c06973b1)
+![image](https://github.com/user-attachments/assets/5c64c2a9-22a1-4f3e-9b6a-ee18aaa4eb50)
+![image](https://github.com/user-attachments/assets/72aceb1a-8b2c-4c68-b6d3-b027b784d367)
+![image](https://github.com/user-attachments/assets/46d82a32-45e7-4856-8a7c-2339ba2757d0)
+![image](https://github.com/user-attachments/assets/6cd93aac-26a2-490a-a3a6-e7b54201d307)
+### Summary
+The Discrete Fourier Transform (DFT) converts a finite-length time-domain signal into its frequency-domain representation.
+
+Formula:
