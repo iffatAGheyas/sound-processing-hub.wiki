@@ -25,3 +25,5 @@
 ![image](https://github.com/user-attachments/assets/e4feeea8-6f5c-495f-a930-fbd1e21af9ad)
 ## 7.2 Spectral-Domain Features
 ![image](https://github.com/user-attachments/assets/5a110920-82f4-40c4-9cd5-da053f4d6074)
+![image](https://github.com/user-attachments/assets/c201d688-3ee1-42e8-8e03-6cb9fb58e5bf)
+![image](https://github.com/user-attachments/assets/0f8f117a-ced7-46c4-95e9-b6789393835b)
