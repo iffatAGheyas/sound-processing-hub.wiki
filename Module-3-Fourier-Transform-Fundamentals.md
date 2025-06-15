@@ -39,3 +39,12 @@ Formula:
 ### Summary
 ![image](https://github.com/user-attachments/assets/33c9ed29-f016-4697-8529-904b5c4a01cb)
 ![image](https://github.com/user-attachments/assets/484d4aa2-630d-4d8c-ae07-cd65ed1d54fe)
+![image](https://github.com/user-attachments/assets/74d5c7c8-6135-495d-8226-d10f65a8960c)
+![image](https://github.com/user-attachments/assets/38038337-9766-47eb-bd97-4ace4f199053)
+![image](https://github.com/user-attachments/assets/9ae94c40-9803-4f8b-8d2c-027d3a793ebd)
+![image](https://github.com/user-attachments/assets/f2573e4c-1478-41ff-a8b8-4a988e96eab2)
+![image](https://github.com/user-attachments/assets/da5e282b-aba1-47ce-a10a-2d10e9ce2f8d)
+![image](https://github.com/user-attachments/assets/a77c8869-ec0e-4576-8e89-e783b4daa90b)
+### Summary
+![image](https://github.com/user-attachments/assets/94a2a3f8-0b8e-420f-87b6-3cd6ddeb2a71)
+![image](https://github.com/user-attachments/assets/4855c5d0-e71f-44bc-a519-2701ecac227d)
