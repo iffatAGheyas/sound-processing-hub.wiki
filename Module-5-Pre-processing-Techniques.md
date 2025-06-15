@@ -45,8 +45,6 @@
 ![image](https://github.com/user-attachments/assets/32a3e31a-83a3-48d0-b7ee-777cbc6507b1)
 
 ### Interpretation
-![image](https://github.com/user-attachments/assets/94d70966-c5b7-4beb-aafd-5136e419c189)
-pppppppppppppppppp
 ![image](https://github.com/user-attachments/assets/2777dde0-c104-446b-b255-98ad0fd83f20)
 ![image](https://github.com/user-attachments/assets/4d45359c-9f2b-47ba-adf5-2b2a5fd02461)
 ![image](https://github.com/user-attachments/assets/e78f141d-7d6e-4959-aabd-a4eab056bc0f)
