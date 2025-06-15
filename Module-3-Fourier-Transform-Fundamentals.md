@@ -28,3 +28,5 @@
 The Discrete Fourier Transform (DFT) converts a finite-length time-domain signal into its frequency-domain representation.
 
 Formula:
+![image](https://github.com/user-attachments/assets/df549bad-b844-4aae-a7a6-434e0d947ced)
+![image](https://github.com/user-attachments/assets/e58c6c44-b2df-41e6-afc3-00170d84362e)
