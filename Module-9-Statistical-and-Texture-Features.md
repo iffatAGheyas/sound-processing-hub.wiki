@@ -55,3 +55,13 @@
 ![image](https://github.com/user-attachments/assets/d2fb0026-9f2d-4bc2-b52c-34b71b37a160)
 ![image](https://github.com/user-attachments/assets/e590f4e1-33ca-41f0-a95a-498ab646de34)
 ![image](https://github.com/user-attachments/assets/dde4e82c-49e6-495a-817e-95412d7f2705)
+
+## Module 9.4: Local Binary Patterns (LBP)
+![image](https://github.com/user-attachments/assets/d9b9637a-f20b-4fd9-9ee9-92b851b57d21)
+![image](https://github.com/user-attachments/assets/78ae90b6-c8c9-4257-9c82-6a884d950b01)
+![image](https://github.com/user-attachments/assets/dd91d77e-ffa3-4049-920f-f9bf17b5c8eb)
+![image](https://github.com/user-attachments/assets/0f037a96-d49e-451c-8862-133582e5a4b9)
+![image](https://github.com/user-attachments/assets/df1e79c4-229b-4859-a7ce-9401196ce626)
+![image](https://github.com/user-attachments/assets/57bab80d-e832-4655-974a-b760158fe511)
+![image](https://github.com/user-attachments/assets/36c6125f-3f2b-45e5-bd8b-7e4388800522)
+![image](https://github.com/user-attachments/assets/025bbabe-2a82-40bc-b3c0-d000c8c3fe5a)
