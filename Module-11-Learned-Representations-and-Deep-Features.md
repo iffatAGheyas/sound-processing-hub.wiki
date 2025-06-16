@@ -5,3 +5,5 @@
 
 ![image](https://github.com/user-attachments/assets/eaf614f0-bee5-40cc-85eb-c8a5a879be0f)
 ![image](https://github.com/user-attachments/assets/f93f9016-16c1-4024-8f89-fa893d658392)
+Please click below to know more about the following algorithms:
+ ✅ [Wav2Vec2](#wav2vec2)
