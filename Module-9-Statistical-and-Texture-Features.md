@@ -42,9 +42,6 @@
 ![image](https://github.com/user-attachments/assets/4b767b06-bfb9-45cb-aa1d-964b23ad54ae)
 ![image](https://github.com/user-attachments/assets/07107778-261a-409e-bd56-cfcd40b484fb)
 
-
-
-pppppppppppppppppppppp
 ![image](https://github.com/user-attachments/assets/90b82749-fa8a-4b69-aced-9d96e50b3fb3)
 ![image](https://github.com/user-attachments/assets/58c92594-8a80-480b-af2f-ecbc2726952c)
 ![image](https://github.com/user-attachments/assets/6bca2bd7-0944-4293-9d50-6d8d3ff04a50)
