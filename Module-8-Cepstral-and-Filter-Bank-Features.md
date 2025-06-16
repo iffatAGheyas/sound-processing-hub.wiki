@@ -33,4 +33,9 @@
 **## Module 8.3:  Mel-Frequency Cepstral Coefficients (MFCCs)**
 
 ![image](https://github.com/user-attachments/assets/54ce5ad7-2cc3-4b9d-98b5-2f5123120146)
+![image](https://github.com/user-attachments/assets/129849b2-47a0-4389-995c-4859eb581ea0)
+![image](https://github.com/user-attachments/assets/bd4fe03b-14e2-4fd0-a787-8a61e86fb1d2)
+![image](https://github.com/user-attachments/assets/e3ce6afd-5abb-48c8-9fe2-4c37a7ec9c27)
+![image](https://github.com/user-attachments/assets/51aa4b5c-7ed0-45c7-ad95-15c47b4836a8)
 
+![image](https://github.com/user-attachments/assets/24da3b23-2e49-4e71-9571-144651bf2794)
