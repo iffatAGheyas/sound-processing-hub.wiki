@@ -5,7 +5,7 @@ Please click below to know more about
 ![image](https://github.com/user-attachments/assets/fbf00f65-ffc9-4e0c-8927-d230529e607e)
 Please click below to know more about the following algorithms:
 
-- ✅ [RNN](https://github.com/iffatAGheyas/Video-Analysis/wiki/Traditional-Recurrent-Neural-Networks-(RNNs))
+-[RNN](https://github.com/iffatAGheyas/Video-Analysis/wiki/Traditional-Recurrent-Neural-Networks-(RNNs))
 - [LSTM](https://github.com/iffatAGheyas/Video-Analysis/wiki/LSTM)
 - [GRU](https://github.com/iffatAGheyas/Video-Analysis/wiki/GRU:-Gated-Recurrent-Unit)
 ![image](https://github.com/user-attachments/assets/70f55b90-22a0-43a9-879f-fdc1cee53ad0)
