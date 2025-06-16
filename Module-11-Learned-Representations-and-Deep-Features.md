@@ -36,3 +36,5 @@ Please click below to know more about Transformer & Self-Attention
 ![image](https://github.com/user-attachments/assets/6914d0fc-019d-4d0f-a948-b43aeb902250)
 ![image](https://github.com/user-attachments/assets/6aa21f89-56db-4f56-9d91-8d6d18475269)
 ![image](https://github.com/user-attachments/assets/cfb54b90-9ca5-4a75-8cf9-62debad4409e)
+![image](https://github.com/user-attachments/assets/0a88aca3-92f6-45f8-8472-ee27a57441d4)
+![image](https://github.com/user-attachments/assets/d0c1326b-9215-4e49-93ed-c5ce6ffa84db)
