@@ -28,4 +28,10 @@ Please click below to know more about CPC:
 
 ![image](https://github.com/user-attachments/assets/eff329cb-0fe8-406f-8c20-d6c708610131)
 Please click below to know more about Transformer & Self-Attention
-[Transformer]()
+[Transformer](https://github.com/iffatAGheyas/transformer-experiments/wiki)
+
+![image](https://github.com/user-attachments/assets/4c368f8d-91b9-45bd-828f-b672cfcd452d)
+![image](https://github.com/user-attachments/assets/43682e6e-5f4f-426a-8d56-a189fc8f72db)
+![image](https://github.com/user-attachments/assets/7ba2684b-f106-4e07-b6b5-5cdc13fe2d5d)
+![image](https://github.com/user-attachments/assets/6914d0fc-019d-4d0f-a948-b43aeb902250)
+![image](https://github.com/user-attachments/assets/6aa21f89-56db-4f56-9d91-8d6d18475269)
