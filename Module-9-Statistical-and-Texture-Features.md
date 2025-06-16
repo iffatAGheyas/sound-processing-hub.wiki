@@ -65,3 +65,8 @@
 ![image](https://github.com/user-attachments/assets/57bab80d-e832-4655-974a-b760158fe511)
 ![image](https://github.com/user-attachments/assets/36c6125f-3f2b-45e5-bd8b-7e4388800522)
 ![image](https://github.com/user-attachments/assets/025bbabe-2a82-40bc-b3c0-d000c8c3fe5a)
+
+## Module 9.5: Gabor Filter Responses
+![image](https://github.com/user-attachments/assets/b09ba456-cdbe-4a85-876f-ff3ceb875522)
+![image](https://github.com/user-attachments/assets/6374bb68-fecf-4d26-993d-4ba7d3b9b847)
+![image](https://github.com/user-attachments/assets/e7521f81-1a17-46ef-b0c0-81abe3cfc4ea)
