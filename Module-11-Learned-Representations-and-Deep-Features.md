@@ -14,4 +14,4 @@ Please click below to know more about HuBERT:
 
 ![image](https://github.com/user-attachments/assets/ab903c11-cb95-43d7-825a-7818d558204c)
 Please click below to know more about CPC:
-✅[HuBERT (Hidden-Unit CPC)](CPC)
+✅[CPC](CPC)
