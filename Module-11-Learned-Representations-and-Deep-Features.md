@@ -11,7 +11,7 @@ Please click below to know more about the following algorithms:
 ![image](https://github.com/user-attachments/assets/70f55b90-22a0-43a9-879f-fdc1cee53ad0)
 
 ![image](https://github.com/user-attachments/assets/eaf614f0-bee5-40cc-85eb-c8a5a879be0f)
-dddd
+
 ![image](https://github.com/user-attachments/assets/f93f9016-16c1-4024-8f89-fa893d658392)
 Please click below to know more about Wav2Vec2:
  ✅ [Wav2Vec2](wav2vec2)
@@ -23,3 +23,9 @@ Please click below to know more about HuBERT:
 ![image](https://github.com/user-attachments/assets/ab903c11-cb95-43d7-825a-7818d558204c)
 Please click below to know more about CPC:
 ✅[CPC](CPC)
+
+![image](https://github.com/user-attachments/assets/27ca94f6-5efe-411a-903a-fc0490d6329d)
+
+![image](https://github.com/user-attachments/assets/eff329cb-0fe8-406f-8c20-d6c708610131)
+Please click below to know more about Transformer & Self-Attention
+[Transformer]()
