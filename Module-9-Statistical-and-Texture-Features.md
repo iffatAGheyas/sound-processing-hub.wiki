@@ -25,7 +25,7 @@
 ![image](https://github.com/user-attachments/assets/c9d7a71a-8388-486d-a03c-f83f87499628)
 ![image](https://github.com/user-attachments/assets/486bcd51-945f-4e29-bb58-cfa6e516b397)
 
-**## Module 9.3: 9.3 Spectrogram Texture via Gray-Level Co-Occurrence Matrix (GLCM)**
+## Module 9.3: Spectrogram Texture via Gray-Level Co-Occurrence Matrix (GLCM)
 ![image](https://github.com/user-attachments/assets/6609f8c3-3e64-4a9f-9783-e7b8f35e2277)
 ![image](https://github.com/user-attachments/assets/81e8dbdc-058c-4071-8a8f-a44fdf2da07d)
 ![image](https://github.com/user-attachments/assets/1ea4f941-516a-4656-bbfe-02722f1d5565)
@@ -36,6 +36,7 @@
 ![image](https://github.com/user-attachments/assets/64bbb87d-c7f4-4517-8de4-9af8d4f4778d)
 ![image](https://github.com/user-attachments/assets/2a53a31c-c25a-49bb-83df-459567194702)
 ![image](https://github.com/user-attachments/assets/104380b1-138a-46aa-93ff-3eb4246e98d7)
+###################
 ![image](https://github.com/user-attachments/assets/b9de260f-2feb-46b9-8b9b-277e7a6c9866)
 ![image](https://github.com/user-attachments/assets/c2cf208c-75c6-4ea9-afcb-894663c589ed)
 ![image](https://github.com/user-attachments/assets/90990ed4-6ccc-4c79-b964-81d9d3c384ec)
