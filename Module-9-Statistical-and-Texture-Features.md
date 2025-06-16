@@ -83,3 +83,5 @@
 ## Module 9.6: Nonlinear Dynamical Texture Features
 ![image](https://github.com/user-attachments/assets/7f23480a-8b73-4367-b1d3-1f1cd9b0cbf4)
 ![image](https://github.com/user-attachments/assets/5986342d-fd14-46be-8c13-3ccb78910c07)
+![image](https://github.com/user-attachments/assets/da7a0fb5-c131-40e0-a632-f2882c74cf4b)
+![image](https://github.com/user-attachments/assets/da7a0fb5-c131-40e0-a632-f2882c74cf4b)
