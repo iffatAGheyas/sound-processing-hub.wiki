@@ -30,6 +30,7 @@
 ![image](https://github.com/user-attachments/assets/d3a4b22f-fedd-4c02-80eb-8d0583f45b07)
 ![image](https://github.com/user-attachments/assets/a6e63e57-691d-4e71-866e-8bc3bd815ac5)
 
+**## Module 8.3:  Mel-Frequency Cepstral Coefficients (MFCCs)**
 
-
+![image](https://github.com/user-attachments/assets/54ce5ad7-2cc3-4b9d-98b5-2f5123120146)
 
