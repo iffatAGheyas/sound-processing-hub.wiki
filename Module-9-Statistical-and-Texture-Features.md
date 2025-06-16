@@ -49,3 +49,6 @@
 ![image](https://github.com/user-attachments/assets/df9ed99d-a75a-4ccb-9293-4a7d4b674ce1)
 ![image](https://github.com/user-attachments/assets/b8675318-24a6-4a81-9ce4-863d1a85d7fb)
 ![image](https://github.com/user-attachments/assets/38ab4357-354d-409d-abbe-547fefc93544)
+
+## Summary
+![image](https://github.com/user-attachments/assets/144eebfc-f056-4d31-abed-50088af61784)
