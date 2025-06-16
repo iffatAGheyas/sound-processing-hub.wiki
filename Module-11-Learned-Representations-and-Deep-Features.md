@@ -7,3 +7,11 @@
 ![image](https://github.com/user-attachments/assets/f93f9016-16c1-4024-8f89-fa893d658392)
 Please click below to know more about Wav2Vec2:
  ✅ [Wav2Vec2](wav2vec2)
+
+![image](https://github.com/user-attachments/assets/03495eb2-b9a9-4f9a-80c7-158d167118c3)
+Please click below to know more about HuBERT:
+ ✅[HuBERT (Hidden-Unit BERT)](HuBERT)
+
+![image](https://github.com/user-attachments/assets/ab903c11-cb95-43d7-825a-7818d558204c)
+Please click below to know more about CPC:
+✅[HuBERT (Hidden-Unit CPC)](CPC)
