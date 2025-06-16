@@ -1,6 +1,7 @@
 ![image](https://github.com/user-attachments/assets/c3fc5696-aedc-4edf-8bdb-8da4e1dc62e5)
 ![image](https://github.com/user-attachments/assets/83baf989-e76b-4302-babb-b9aceda7f6bd)
-aa
+Please click below to know more about
+✅ [CNN](https://example.com/wav2vec2)
 ![image](https://github.com/user-attachments/assets/fbf00f65-ffc9-4e0c-8927-d230529e607e)
 bbb
 ![image](https://github.com/user-attachments/assets/70f55b90-22a0-43a9-879f-fdc1cee53ad0)
