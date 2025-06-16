@@ -3,4 +3,3 @@
 ![image](https://github.com/user-attachments/assets/fbf00f65-ffc9-4e0c-8927-d230529e607e)
 ![image](https://github.com/user-attachments/assets/70f55b90-22a0-43a9-879f-fdc1cee53ad0)
 
-✅ Wav2Vec2 <href="Wav2Vec2">
